@@ -32,7 +32,7 @@ export default function Footer() {
             <Link href="/contact" className="footerlink">Contact Form</Link>
           </div>
         </div>
-        <div className="footer-btm-wrap" style={{ flexDirection: 'column', alignItems: 'center' }}>
+        <div className="footer-btm-wrap" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
           <div className="footer-btm-text">
             © 2026 Bacchanlian Wine Society  |{' '}
             <a href="#" className="footer-btm-link">Terms of Service</a>
