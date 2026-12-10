@@ -28,12 +28,12 @@ export default function EventsPage() {
                     <span className="link">Malbec wine</span>, live music from Jon Jon, and food samples. The Bacchanalian Society&apos;s signature event is a blind wine tasting where participants sample wine throughout the night and vote for their favorite while each bottle&apos;s brand name is hidden. This event brings together wine enthusiasts, philanthropists, foodies, and young professionals to network, mingle, and raise money for Charity. Event is January 28, 2027 at 7pm-10pm.
                   </p>
                 </div>
-                <div className="buttom-wrapper" style={{ marginTop: '2rem', justifyContent: 'flex-start' }}>
+                <div style={{ marginTop: '2rem' }}>
                   <a
                     href={TICKETS_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="secondary-button borderdesign red w-inline-block"
+                    className="primary-button w-inline-block"
                   >
                     <div>Buy Tickets</div>
                   </a>
