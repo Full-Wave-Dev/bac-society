@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
-import { STRIPE_PAYMENT_LINK } from '@/lib/stripe'
+import { TICKETS_URL } from '@/lib/tickets'
 
 export default function Nav({ transparent = false }: { transparent?: boolean }) {
   const pathname = usePathname()
@@ -61,7 +61,7 @@ export default function Nav({ transparent = false }: { transparent?: boolean }) 
           </button>
         </div>
         <a
-          href={STRIPE_PAYMENT_LINK}
+          href={TICKETS_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="primary-button cc-contact-us w-inline-block"

@@ -2,11 +2,12 @@ import Link from 'next/link'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import type { Metadata } from 'next'
-import { STRIPE_PAYMENT_LINK } from '@/lib/stripe'
+import { TICKETS_URL } from '@/lib/tickets'
 
 export const metadata: Metadata = {
   title: 'Bacchanalian Society',
   description: 'The Bacchanalian Society of Ohio is a Cincinnati based non-profit that brings together young professionals over wine to mix, mingle, and raise money for worthy causes.',
+  alternates: { canonical: '/' },
 }
 
 export default function Home() {
@@ -25,7 +26,7 @@ export default function Home() {
               </div>
               <div className="buttom-wrapper">
                 <a
-                  href={STRIPE_PAYMENT_LINK}
+                  href={TICKETS_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="secondary-button borderdesign red w-inline-block"
@@ -88,8 +89,8 @@ export default function Home() {
           <div className="cta-wrap">
             <div>
               <div className="cta-text">
-                <div className="heading-jumbo-small">Fall Tasting 2026<br /></div>
-                <div className="paragraph-bigger cc-bigger-light">October 1, 2026 · 7pm–10pm<br />Elm Street Plaza<br />Pinot Grigio<br /></div>
+                <div className="heading-jumbo-small">Winter Bacchanalian Wine Tasting<br /></div>
+                <div className="paragraph-bigger cc-bigger-light">January 28, 2027 · 7pm–10pm<br />TQL Stadium First Financial Club<br />Malbec<br /></div>
               </div>
               <Link href="/events" className="primary-button cc-jumbo-button w-inline-block">
                 <div>View Info</div>

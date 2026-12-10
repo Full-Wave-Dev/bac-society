@@ -32,15 +32,23 @@ export default function Footer() {
             <Link href="/contact" className="footerlink">Contact Form</Link>
           </div>
         </div>
-        <div className="footer-btm-wrap">
+        <div className="footer-btm-wrap" style={{ flexDirection: 'column', alignItems: 'center' }}>
           <div className="footer-btm-text">
-            Website By{' '}
-            <a href="https://www.fullwavedev.com/about-us" target="_blank" rel="noreferrer" className="footer-btm-link">Trevor Imhoff</a>
-            {' '}| © 2026 Bacchanlian Wine Society  |{' '}
+            © 2026 Bacchanlian Wine Society  |{' '}
             <a href="#" className="footer-btm-link">Terms of Service</a>
             {' '}|{' '}
             <a href="#" className="footer-btm-link">Privacy Policy</a>
           </div>
+          <a
+            href="https://www.fullwavedev.com"
+            target="_blank"
+            rel="noopener"
+            aria-label="Built by Full Wave Development"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 8, marginTop: 16, fontSize: 13, lineHeight: 1, color: 'inherit', textDecoration: 'none', opacity: 0.82 }}
+          >
+            <span aria-hidden="true">Built by</span>
+            <img src="/fullwave/fullwave-logo-color.svg" alt="" width={85} height={22} loading="lazy" style={{ display: 'block', height: 22, width: 'auto' }} />
+          </a>
         </div>
       </div>
     </div>
