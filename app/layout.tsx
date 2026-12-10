@@ -10,7 +10,6 @@ export const metadata: Metadata = {
     title: 'Bacchanalian Society',
     description: 'The Bacchanalian Society of Ohio is a Cincinnati based non-profit that brings together young professionals over wine to mix, mingle, and raise money for worthy causes.',
     images: ['/images/Meta-Thumbnail.png'],
-    url: '/',
     type: 'website',
   },
   twitter: { card: 'summary_large_image', title: 'Bacchanalian Society' },
